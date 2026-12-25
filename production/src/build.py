@@ -139,4 +139,6 @@ def run():
         for pos,tile in enumerate(tiles):
             with Image.open(tile) as im:montage.paste(im.resize((width-2,height-2),Image.Resampling.LANCZOS),(pos%cols*width+1,pos//cols*height+1))
         montage.save('previewimage.png')
+    import fit_g500
+    fit_g500.build()
 if __name__=='__main__':run()

@@ -51,6 +51,14 @@ Select a vehicle name to see its in-game settings.
 | [Mercedes-Benz G 65 AMG (W463) \[450 kW\]](w463_g65amg_2012/script.ini) | 2012–2015 | 450 | 230 | [View](production/views/w463_g65amg_2012.jpg) · [Model](production/masters/w463_g65amg_2012.zip) |
 | [Mercedes-Benz G 65 AMG (W463) \[463 kW\]](w463_g65amg_2015/script.ini) | 2015–2018 | 463 | 230 | [View](production/views/w463_g65amg_2015.jpg) · [Model](production/masters/w463_g65amg_2015.zip) |
 
+## G 500 long wheelbase · 2008–2015
+
+![G 500 in silver](production/views/G500.png)
+
+The 285 kW G 500 has a 2,850 mm wheelbase, seven paint finishes and its own V8 sound set. The game uses a detailed model and a simplified model for distance. The Blender scene includes the interior used to render the window textures.
+
+[Blender scene](production/Blender/G500.blend) · [G 500 source](production/src/g500/) · [Model views](production/views/w463_g500_2008.jpg)
+
 ## Project files
 
 [Source](production/src/) · [Model and paint masters](production/masters/) · [Textures](textures/) · [Sounds](sounds/) · [Workshop settings](workshopconfig.ini)

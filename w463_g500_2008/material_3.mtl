@@ -1,7 +1,7 @@
 $SUBMATERIAL Enamel_900000463
-$TEXTURE_MTL 0 ../textures/finish_3.dds
-$TEXTURE_MTL 1 ../textures/surface.dds
-$TEXTURE_MTL 2 ../textures/relief.dds
+$TEXTURE_MTL 0 ../textures/g500_finish_3.dds
+$TEXTURE_MTL 1 ../textures/g500_surface.dds
+$TEXTURE_MTL 2 ../textures/g500_relief.dds
 $DIFFUSECOLOR 0.97 0.97 0.97 1.0
 $SPECULARCOLOR 0.32 0.32 0.32 1.0
 $AMBIENTCOLOR 0.78 0.78 0.78 1.0

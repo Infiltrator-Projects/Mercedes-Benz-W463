@@ -1,0 +1,122 @@
+{
+  "id": "900008463",
+  "repo": "Mercedes-Benz-W463",
+  "pack": "W463",
+  "series": 463,
+  "brand": "MB",
+  "mark": "W463",
+  "title": "Mercedes-Benz G 500 \u00b7 W463",
+  "note": "Mercedes-Benz G 500 \u00b7 W463",
+  "description": "Mercedes-Benz G 500 \u00b7 W463 | One vehicle for local testing.",
+  "tags": [
+    "2"
+  ],
+  "gears": 7,
+  "rpm": 24,
+  "cylinders": 8,
+  "vehicles": {
+    "w463_g500_2008": {
+      "name": "Mercedes-Benz G 500 (W463) [285 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.64600 0.92300 2.33400",
+        "$LIGHT_FORWARD -0.64600 0.92300 2.33400",
+        "$LIGHT_BLINKER 0.68600 1.24000 2.10000",
+        "$LIGHT_BLINKER -0.68600 1.24000 2.10000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.08300",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.08300",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.08300",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.08300",
+        "$NAME_STR \"Mercedes-Benz G 500 (W463) [285 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2008 2015",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 285",
+        "$MOVEMENT_EMPTY_WEIGHT 2.520"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "8695a1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
