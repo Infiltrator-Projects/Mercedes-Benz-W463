@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W463](previewimage.png)
 
+## History
+
+Ten years after the original G model appeared, Mercedes-Benz presented the **463 series** in 1989. The new generation reached customers in 1990 with permanent four-wheel drive and a much more elaborate interior. The upright windscreen, exposed door hinges and spare wheel on the rear door preserved the familiar outline of the Graz-built vehicle.
+
+In 1993 Mercedes-Benz tried a five-litre V8 in the long-wheelbase station wagon. Only 446 examples of the 500 GE V8 were built in 1993 and 1994. The idea returned in 1998 when the G 500 became a regular member of the range.
+
+The performance models that followed included the supercharged G 55 AMG and, in 2012, the six-litre twin-turbo V12 G 65 AMG. The distance between that car and the original 230 GE is considerable, yet both retained the separate frame and rigid axles that characterised this generation through 2018.
+
 ## Installation
 
 1. [Download 900000463.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W463/raw/refs/heads/main/production/900000463.zip).
