@@ -1,0 +1,1391 @@
+{
+  "id": "900000463",
+  "repo": "Mercedes-Benz-W463",
+  "pack": "W463",
+  "series": 463,
+  "brand": "MB",
+  "mark": "W463",
+  "title": "Mercedes-Benz W463",
+  "note": "Mercedes-Benz W463 covers 26 configurations with in-game availability spanning 1990–2018. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W463 covers 26 configurations with in-game availability spanning 1990–2018. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2",
+    "4"
+  ],
+  "gears": 4,
+  "rpm": 24,
+  "cylinders": 6,
+  "vehicles": {
+    "w463_230ge": {
+      "name": "Mercedes-Benz 230 GE (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz 230 GE (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1990 1993",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 145",
+        "$MOVEMENT_POWER_KW 93",
+        "$MOVEMENT_EMPTY_WEIGHT 2.100"
+      ],
+      "count": 7,
+      "speed": 145,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        12.454,
+        32.189,
+        56.099,
+        83.2,
+        112.951,
+        145
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_300gd": {
+      "name": "Mercedes-Benz 300 GD (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz 300 GD (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1990 1993",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 135",
+        "$MOVEMENT_POWER_KW 83",
+        "$MOVEMENT_EMPTY_WEIGHT 2.220"
+      ],
+      "count": 7,
+      "speed": 135,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        11.595,
+        29.969,
+        52.23,
+        77.462,
+        105.161,
+        135
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_300ge": {
+      "name": "Mercedes-Benz 300 GE (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz 300 GE (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1990 1993",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 125",
+        "$MOVEMENT_EMPTY_WEIGHT 2.180"
+      ],
+      "count": 7,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        13.742,
+        35.519,
+        61.903,
+        91.807,
+        124.635,
+        160
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_500gev8": {
+      "name": "Mercedes-Benz 500 GE V8 (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz 500 GE V8 (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1993 1994",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 177",
+        "$MOVEMENT_EMPTY_WEIGHT 2.370"
+      ],
+      "count": 7,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        15.03,
+        38.849,
+        67.706,
+        100.414,
+        136.32,
+        175
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g270cdi": {
+      "name": "Mercedes-Benz G 270 CDI (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 270 CDI (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2001 2006",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 160",
+        "$MOVEMENT_POWER_KW 115",
+        "$MOVEMENT_EMPTY_WEIGHT 2.380"
+      ],
+      "count": 7,
+      "speed": 160,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        13.742,
+        35.519,
+        61.903,
+        91.807,
+        124.635,
+        160
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g300turbodiesel": {
+      "name": "Mercedes-Benz G 300 Turbodiesel (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 300 Turbodiesel (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1996 2000",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 165",
+        "$MOVEMENT_POWER_KW 130",
+        "$MOVEMENT_EMPTY_WEIGHT 2.330"
+      ],
+      "count": 7,
+      "speed": 165,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        14.172,
+        36.629,
+        63.837,
+        94.676,
+        128.53,
+        165
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g320_1994": {
+      "name": "Mercedes-Benz G 320 (W463) [155 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 320 (W463) [155 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1994 1997",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 155",
+        "$MOVEMENT_EMPTY_WEIGHT 2.280"
+      ],
+      "count": 7,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        14.601,
+        37.739,
+        65.772,
+        97.545,
+        132.425,
+        170
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g320_1997": {
+      "name": "Mercedes-Benz G 320 (W463) [158 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 320 (W463) [158 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1997 2005",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 158",
+        "$MOVEMENT_EMPTY_WEIGHT 2.320"
+      ],
+      "count": 7,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        15.03,
+        38.849,
+        67.706,
+        100.414,
+        136.32,
+        175
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g320cdi": {
+      "name": "Mercedes-Benz G 320 CDI (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 320 CDI (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2006 2009",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 177",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 2.480"
+      ],
+      "count": 7,
+      "speed": 177,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        15.202,
+        39.293,
+        68.48,
+        101.561,
+        137.878,
+        177
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g350bluetec": {
+      "name": "Mercedes-Benz G 350 BlueTEC (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 350 BlueTEC (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2010 2015",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 155",
+        "$MOVEMENT_EMPTY_WEIGHT 2.500"
+      ],
+      "count": 7,
+      "speed": 175,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        15.03,
+        38.849,
+        67.706,
+        100.414,
+        136.32,
+        175
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g350bluetec_police": {
+      "name": "Mercedes-Benz G 350 BlueTEC (W463) - Police",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$SIREN_POINT -0.46700 2.04300 0.27700",
+        "$SIREN_POINT 0.46700 2.04300 0.27700",
+        "$NAME_STR \"Mercedes-Benz G 350 BlueTEC (W463) - Police\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_POLICECAR 1",
+        "$AVAILABLE 2012 2015",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 175",
+        "$MOVEMENT_POWER_KW 155",
+        "$MOVEMENT_EMPTY_WEIGHT 2.57",
+        "$FAMILY 900000463/w463_g350bluetec"
+      ],
+      "count": 1,
+      "speed": 175,
+      "siren": true,
+      "paint": [
+        7
+      ],
+      "gears": [
+        15.03,
+        38.849,
+        67.706,
+        100.414,
+        136.32,
+        175
+      ],
+      "source": {
+        "main": "3aa5046c208c290e6f1cf68d",
+        "lod1": "200ba28cbd9cd84e00d194ee"
+      }
+    },
+    "w463_g350cdi": {
+      "name": "Mercedes-Benz G 350 CDI (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 350 CDI (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2009 2010",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 177",
+        "$MOVEMENT_POWER_KW 165",
+        "$MOVEMENT_EMPTY_WEIGHT 2.480"
+      ],
+      "count": 7,
+      "speed": 177,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        15.202,
+        39.293,
+        68.48,
+        101.561,
+        137.878,
+        177
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g350turbodiesel": {
+      "name": "Mercedes-Benz G 350 Turbodiesel (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 350 Turbodiesel (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1993 1996",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 145",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 2.300"
+      ],
+      "count": 7,
+      "speed": 145,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        12.454,
+        32.189,
+        56.099,
+        83.2,
+        112.951,
+        145
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g350d": {
+      "name": "Mercedes-Benz G 350 d (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 350 d (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2015 2018",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 192",
+        "$MOVEMENT_POWER_KW 180",
+        "$MOVEMENT_EMPTY_WEIGHT 2.550"
+      ],
+      "count": 7,
+      "speed": 192,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        16.491,
+        42.623,
+        74.283,
+        110.168,
+        149.563,
+        192
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g400cdi": {
+      "name": "Mercedes-Benz G 400 CDI (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 400 CDI (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2000 2006",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 184",
+        "$MOVEMENT_EMPTY_WEIGHT 2.490"
+      ],
+      "count": 7,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        15.46,
+        39.959,
+        69.64,
+        103.283,
+        140.215,
+        180
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g500_1998": {
+      "name": "Mercedes-Benz G 500 (W463) [218 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 500 (W463) [218 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1998 2008",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 218",
+        "$MOVEMENT_EMPTY_WEIGHT 2.420"
+      ],
+      "count": 7,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        16.319,
+        42.179,
+        73.509,
+        109.021,
+        148.005,
+        190
+      ],
+      "source": {
+        "main": "199bb0505e6571296aaae8d6",
+        "lod1": "b28f4e59fa473d8bad340b77"
+      }
+    },
+    "w463_g500_2008": {
+      "name": "Mercedes-Benz G 500 (W463) [285 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 500 (W463) [285 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2008 2015",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 285",
+        "$MOVEMENT_EMPTY_WEIGHT 2.520"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g500_2015": {
+      "name": "Mercedes-Benz G 500 (W463) [310 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 500 (W463) [310 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2015 2018",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 310",
+        "$MOVEMENT_EMPTY_WEIGHT 2.580"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "bd510c3a5b085e473b747cde",
+        "lod1": "6293d682aa1dc049f1ce673a"
+      }
+    },
+    "w463_g55amg": {
+      "name": "Mercedes-Benz G 55 AMG (W463)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 55 AMG (W463)\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 1999 2004",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 260",
+        "$MOVEMENT_EMPTY_WEIGHT 2.500"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g55amgkompressor_2004": {
+      "name": "Mercedes-Benz G 55 AMG Kompressor (W463) [350 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 55 AMG Kompressor (W463) [350 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2004 2006",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 350",
+        "$MOVEMENT_EMPTY_WEIGHT 2.550"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g55amgkompressor_2006": {
+      "name": "Mercedes-Benz G 55 AMG Kompressor (W463) [368 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 55 AMG Kompressor (W463) [368 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2006 2008",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 368",
+        "$MOVEMENT_EMPTY_WEIGHT 2.550"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g55amgkompressor_2008": {
+      "name": "Mercedes-Benz G 55 AMG Kompressor (W463) [373 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 55 AMG Kompressor (W463) [373 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2008 2012",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 373",
+        "$MOVEMENT_EMPTY_WEIGHT 2.550"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g63amg_2012": {
+      "name": "Mercedes-Benz G 63 AMG (W463) [400 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 63 AMG (W463) [400 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2012 2015",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 400",
+        "$MOVEMENT_EMPTY_WEIGHT 2.550"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g63amg_2015": {
+      "name": "Mercedes-Benz G 63 AMG (W463) [420 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 63 AMG (W463) [420 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2015 2018",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 210",
+        "$MOVEMENT_POWER_KW 420",
+        "$MOVEMENT_EMPTY_WEIGHT 2.550"
+      ],
+      "count": 7,
+      "speed": 210,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        18.036,
+        46.619,
+        81.247,
+        120.496,
+        163.584,
+        210
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g65amg_2012": {
+      "name": "Mercedes-Benz G 65 AMG (W463) [450 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 65 AMG (W463) [450 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2012 2015",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 450",
+        "$MOVEMENT_EMPTY_WEIGHT 2.650"
+      ],
+      "count": 7,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    },
+    "w463_g65amg_2015": {
+      "name": "Mercedes-Benz G 65 AMG (W463) [463 kW]",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD 0.60300 0.91600 2.26900",
+        "$LIGHT_FORWARD -0.60300 0.91600 2.26900",
+        "$LIGHT_BLINKER 0.68596 0.93500 2.24000",
+        "$LIGHT_BLINKER -0.68596 0.93500 2.24000",
+        "$LIGHT_BACKWARD 0.61800 0.57200 -2.05000",
+        "$LIGHT_BACKWARD -0.61800 0.57200 -2.05000",
+        "$LIGHT_BLINKER 0.71700 0.59400 -2.04000",
+        "$LIGHT_BLINKER -0.71700 0.59400 -2.04000",
+        "$NAME_STR \"Mercedes-Benz G 65 AMG (W463) [463 kW]\"",
+        "$COST_USD 1",
+        "$RESOURCE_CAPACITY 5",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$SKILL_PERSONAL 1",
+        "$AVAILABLE 2015 2018",
+        "$COUNTRY 39003",
+        "$MOVEMENT_SPEED 230",
+        "$MOVEMENT_POWER_KW 463",
+        "$MOVEMENT_EMPTY_WEIGHT 2.650"
+      ],
+      "count": 7,
+      "speed": 230,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gears": [
+        19.754,
+        51.059,
+        88.985,
+        131.972,
+        179.163,
+        230
+      ],
+      "source": {
+        "main": "625638a76c3541dadf51a93b",
+        "lod1": "085332e7cc02bda57aeb0e82"
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "234568",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "d5dddb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "21222b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "8d2136",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "606579",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "eae8de",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "8695a1",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "e7e8df",
+      "service": 1,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
