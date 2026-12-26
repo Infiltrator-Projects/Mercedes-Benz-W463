@@ -80,10 +80,14 @@ def greenhouse():
 def hood():
  # Integral wing shoulders with a raised, tapered bonnet
  for d in D:
-  profile=[(.487,1.144),(.513,1.128),(.535,1.117),(.552,1.114),(.568,1.123),(.586,1.13),(.783,1.129),(.82,1.124),(.84,1.111),(.85,1.085),(.85,1.062)]
+  profile=[(.487,1.144),(.513,1.128),(.535,1.117),(.552,1.114),(.568,1.123),(.586,1.13),(.783,1.129),(.82,1.124),(.841,1.111),(.849,1.097),(.852,1.087),(.852,1.064),(.852,1.046)]
   def wing(i,t):
-   x,y=profile[i];return d*x,y+(.067*t)*min(1,(y-1.062)/.052),-2.268+1.158*t
-  patch(P,range(len(profile)),seq(6,2),wing,(d,1,0),lambda i,t:(i/11,t))
+   x,y=profile[i]
+   slope=min(1.,max(0.,(y-1.056)/.036))
+   return d*x,y+.064*t*slope,-2.268+1.183*t
+  patch(P,range(len(profile)),seq(10,4),wing,(d,1,0),lambda i,t:(i/(len(profile)-1),t))
+  cap(P,[wing(i,1) for i in range(len(profile))]+[(d*.50,1.046,-1.085)],(0,0,1))
+  cap(P,[wing(i,0) for i in range(len(profile))]+[(d*.50,1.046,-2.268)],(0,0,-1))
  profile=[(0,1.211),(.30,1.205),(.439,1.193),(.483,1.183),(.497,1.173),(.505,1.154),(.513,1.138),(.524,1.13),(.535,1.128)]
  curve=[(-2.307,-.069),(-2.302,-.04),(-2.289,-.022),(-2.269,-.011),(-2.235,-.004),(-2.13,0),(-1.65,.019),(-1.26,.043),(-1.125,.045)]
  def top(i,j):
@@ -164,7 +168,7 @@ def back():
  for n,profile in [('black',[(.319,1.983),(.386,2.029),(.397,2.062)]),('chrome',[(.397,2.062),(.401,2.077),(.401,2.251),(.399,2.267),(.389,2.281),(.368,2.293)]),(P,[(.368,2.293),(.345,2.305),(.269,2.32),(.235,2.322),(.217,2.32),(.205,2.316),(.19,2.315),(0,2.318)])]:
   patch(n,seq(53,21,0,2*pi),range(len(profile)),lambda t,i:(x+cos(t)*profile[i][0],y+sin(t)*profile[i][0],profile[i][1]),lambda q:q-[x,y,2.177],lambda t,i:(t/(2*pi),i/(len(profile)-1)))
  tube('chrome',(x,y,2.314),(x,y,2.327),.11,16 if far else 44,'star')
-def construct(k,v,level):
+def base_shape(k,v,level):
  far=level!='main';init(None,far)
  deck(P,[(.339,.812,-1.011,.705,.037),(.382,.849,-1.032,.726,.039),(1.079,.849,-1.028,.722,.032)])
  deck(P,[(.986,.847,-2.26,2.002,.062),(1.076,.847,-2.26,2.002,.066)])
@@ -221,3 +225,12 @@ def construct(k,v,level):
   pipe('black',[wiper(x-.155,1.305),wiper(x+.28,1.358)],.008,(0,0,1))
  return export(None,None,0)
 def fittings_ini(k,v):return []
+
+def construct(k, v, level):
+    from pathlib import Path
+    import sys
+    parent = str(Path(__file__).resolve().parent.parent)
+    if parent not in sys.path:
+        sys.path.append(parent)
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))

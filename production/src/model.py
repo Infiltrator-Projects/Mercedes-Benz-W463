@@ -2,7 +2,7 @@
 from design import *
 from collections import defaultdict
 import numpy as np, gzip
-def construct(k,v,level):
+def base_shape(k,v,level):
     parts=defaultdict(list)
     path=Path(__file__).with_name('bodies')/(v['source'][level]+'.obj.gz')
     xyz=[];uv=[];norm=[];groups={}
@@ -23,3 +23,7 @@ def construct(k,v,level):
         parts[name].append((xyz[a],uv[b],norm[c]))
     return parts
 def fittings_ini(k,v):return []
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
